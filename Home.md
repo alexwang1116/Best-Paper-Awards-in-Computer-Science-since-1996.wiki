@@ -18,10 +18,10 @@
 ----------
 
 <details>
-<summary>[<h1 id="1">MobiCom (the Annual International Conference on Mobile Computing and Networking) </h1>](https://www.sigmobile.org/mobicom/)</summary>
+<summary> <h1 id="1">MobiCom (the Annual International Conference on Mobile Computing and Networking) </h1> </summary>
 
 
-The Annual International Conference on Mobile Computing and Networking (MobiCom) has been held every year since 1995. The conference serves as the premier international forum addressing networks, systems, algorithms, and applications that support the symbiosis of mobile computers and wireless networks. The conference covers all areas of mobile computing and mobile and wireless networking.
+**The Annual International Conference on Mobile Computing and Networking** ([MobiCom](https://www.sigmobile.org/mobicom/)) has been held every year since 1995. The conference serves as the premier international forum addressing networks, systems, algorithms, and applications that support the symbiosis of mobile computers and wireless networks. The conference covers all areas of mobile computing and mobile and wireless networking.
 
 <details>
 <summary><big> <b> MobiCom conferences have been held in locations around the world:</b> </big> </summary>
@@ -489,10 +489,10 @@ Mikael Degermark, Mathias Engan, Bjorn Nordgren and Stephen Pink (Lulea Universi
 
 
 <details>
-<summary>[<h1 id="2">SIGCOMM (the Annual Conference of the Special Interest Group on Data Communication) </h1>](http://sigcomm.org/events/sigcomm-conference)  </summary>
+<summary><h1 id="2">SIGCOMM (the Annual Conference of the Special Interest Group on Data Communication) </h1> </summary>
 
 
-SIGCOMM is the flagship annual conference of the Special Interest Group on Data Communication (SIGCOMM), a vital special interest group of the Association for Computing Machinery (ACM).
+[SIGCOMM](http://sigcomm.org/events/sigcomm-conference) is the flagship **annual conference of the Special Interest Group on Data Communication** (SIGCOMM), a vital special interest group of the Association for Computing Machinery (ACM).
 
 
 <details>
@@ -720,11 +720,11 @@ Paramvir Bahl, Ranveer Chandra, Thomas Moscibroda, Rohan Murthy, and Matt Welsh
 
 
 <details>
-<summary>[<h1 id="3">INFOCOM (IEEE International Conference on Computer Communications) </h1>](https://infocom2021.ieee-infocom.org/about)  </summary>
+<summary> <h1 id="3">INFOCOM (IEEE International Conference on Computer Communications) </h1> </summary>
 
 
 
-IEEE INFOCOM is a top ranked conference on networking in the research community. It is a major conference venue for researchers to present and exchange significant and innovative contributions and ideas in the field of networking and closely related areas. IEEE INFOCOM covers both theoretical and systems research. 
+IEEE [INFOCOM](https://infocom2021.ieee-infocom.org/about) is a top ranked conference on networking in the research community. It is a major conference venue for researchers to present and exchange significant and innovative contributions and ideas in the field of networking and closely related areas. IEEE INFOCOM covers both theoretical and systems research. 
 
 
 ### Past Conferences:
@@ -945,10 +945,10 @@ Minghong Lin (California Institute of Technology), [Adam Wierman](http://users.c
 
 
 <details>
-<summary>[<h1 id="4">NSDI (USENIX Symposium on Networked Systems Design and Implementation)</h1>](https://www.usenix.org/conference/nsdi20)  </summary>
+<summary> <h1 id="4">NSDI (USENIX Symposium on Networked Systems Design and Implementation)</h1> </summary>
 
 
-NSDI focuses on the design principles, implementation, and practical evaluation of networked and distributed systems. Our goal is to bring together researchers from across the networking and systems community to foster a broad approach to addressing overlapping research challenges.
+[NSDI](https://www.usenix.org/conference/nsdi20) focuses on the design principles, implementation, and practical evaluation of networked and distributed systems. Our goal is to bring together researchers from across the networking and systems community to foster a broad approach to addressing overlapping research challenges.
 
 
 ### PAST NSDI SYMPOSIA:
@@ -1092,12 +1092,12 @@ Matthew P. Grosvenor, University of Cambridge; Malte Schwarzkopf, University of 
 
 
 <details>
-<summary>[<h1 id="5">CCS (ACM Conference on Computer and Communications Security)</h1>](https://sigsac.org/ccs.html) </summary>
+<summary> <h1 id="5">CCS (ACM Conference on Computer and Communications Security)</h1> </summary>
 
 
 
 
-The ACM Conference on Computer and Communications Security (CCS) is the flagship annual conference of the Special Interest Group on Security, Audit and Control (SIGSAC) of the Association for Computing Machinery (ACM).
+**The ACM Conference on Computer and Communications Security** ([CCS](https://sigsac.org/ccs.html)) is the flagship annual conference of the Special Interest Group on Security, Audit and Control (SIGSAC) of the Association for Computing Machinery (ACM).
 
 
 ### Previous CCS Conferences
@@ -1195,7 +1195,11 @@ In this paper, we propose a new framework called V-Shuttle to conduct hypervisor
 ----------
 
 <details>
-<summary>[<h1 id="6">ACL (Annual Meeting of the Association for Computational Linguistics)</h1>](https://aclweb.org/portal/acl) </summary>
+<summary> <h1 id="6">ACL (Annual Meeting of the Association for Computational Linguistics)</h1> </summary>
+
+
+**The Association for Computational Linguistics** ([ACL](https://aclweb.org/portal/acl)) is the premier international scientific and professional society for people working on computational problems involving human language, a field often referred to as either computational linguistics or natural language processing (NLP). The association was founded in 1962, originally named the Association for Machine Translation and Computational Linguistics (AMTCL), and became the ACL in 1968. Activities of the ACL include the holding of an annual meeting each summer and the sponsoring of the journal Computational Linguistics, published by MIT Press; this conference and journal are the leading publications of the field. For more information, see: [https://www.aclweb.org/](https://www.aclweb.org/). 
+
 
 
 ### ACL 2018 (56th Annual Meeting of the Association for Computational Linguistics) Best Papers
